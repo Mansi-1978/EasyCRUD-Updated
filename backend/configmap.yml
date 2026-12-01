@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: backend-config
+  namespace: easycrud
+
+data:
+  DB_HOST: "mariadb"
+  DB_PORT: "3306"
+  DB_NAME: "student_db"
