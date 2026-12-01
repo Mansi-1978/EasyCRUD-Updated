@@ -19,8 +19,6 @@ spec:
       labels:
         app: backend
     spec:
-      securityContext:
-        runAsNonRoot: true
       topologySpreadConstraints:
         - maxSkew: 1
           topologyKey: kubernetes.io/hostname
